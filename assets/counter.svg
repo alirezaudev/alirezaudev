@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 134" width="600" height="134" role="img" aria-labelledby="title desc">
+  <title id="title">Can both clients get 42?</title>
+  <desc id="desc">The counter starts at 41. One increment returns 42. The next increments 42 to 43.</desc>
+  <defs>
+    <pattern id="ticks" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M0 0v10" stroke="#9ccad6" stroke-width="1.5" opacity=".15"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="134" rx="8" fill="#151c21"/>
+  <rect x="222" y="15" width="156" height="66" fill="url(#ticks)"/>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M161 47h67m-10-9 10 9-10 9" stroke="#77b9c9"/>
+    <path d="M372 47h67m-10-9 10 9-10 9" stroke="#d8c490"/>
+  </g>
+  <g font-family="Consolas, 'Liberation Mono', monospace" text-anchor="middle" font-weight="bold" font-size="70">
+    <text x="96" y="70" fill="#9aa8af">41</text>
+    <text x="300" y="70" fill="#a5d6e2">42</text>
+    <text x="504" y="70" fill="#efdfb7">43</text>
+  </g>
+  <g fill="none" stroke-width="1.6">
+    <path d="M26 84v6h140v-6" stroke="#839199"/>
+    <path d="M222 84v6h156v-6" stroke="#77b9c9"/>
+    <path d="M434 84v6h140v-6" stroke="#d8c490"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" font-size="21" font-weight="500">
+    <text x="96" y="118" fill="#bdc6ca">start</text>
+    <text x="300" y="118" fill="#bde3ec">first INCR</text>
+    <text x="504" y="118" fill="#efdfb7">second INCR</text>
+  </g>
+</svg>

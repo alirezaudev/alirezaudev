@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 134" width="600" height="134" role="img" aria-labelledby="title desc">
+  <title id="title">Can two bytes keep a parser busy forever?</title>
+  <desc id="desc">At offset 12 in a malformed DNS message, the bytes C0 0C point back to offset 12.</desc>
+  <defs>
+    <pattern id="ticks" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M0 0v10" stroke="#9ccad6" stroke-width="1.5" opacity=".15"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="134" rx="8" fill="#151c21"/>
+  <rect x="191" y="24" width="218" height="57" fill="url(#ticks)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M504 23v-2q0-10-10-10H106q-10 0-10 10v3" stroke="#dbb179" stroke-width="2" stroke-dasharray="4 5"/>
+    <path d="M89 19l7 7 7-7" stroke="#dbb179" stroke-width="2.5"/>
+    <path d="M144 54h38m-8-7 8 7-8 7" stroke="#77b9c9" stroke-width="2.5"/>
+    <path d="M418 54h38m-8-7 8 7-8 7" stroke="#d8c490" stroke-width="2.5"/>
+  </g>
+  <g font-family="Consolas, 'Liberation Mono', monospace" text-anchor="middle" font-weight="bold" font-size="58">
+    <text x="96" y="73" fill="#9aa8af">12</text>
+    <text x="300" y="73" fill="#a5d6e2">C0 0C</text>
+    <text x="504" y="73" fill="#efdfb7">12</text>
+  </g>
+  <g fill="none" stroke-width="1.6">
+    <path d="M26 84v6h140v-6" stroke="#839199"/>
+    <path d="M191 84v6h218v-6" stroke="#77b9c9"/>
+    <path d="M434 84v6h140v-6" stroke="#d8c490"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" font-size="21" font-weight="500">
+    <text x="96" y="118" fill="#bdc6ca">offset</text>
+    <text x="300" y="118" fill="#bde3ec">pointer</text>
+    <text x="504" y="118" fill="#efdfb7">target</text>
+  </g>
+</svg>
